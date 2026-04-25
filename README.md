@@ -1,20 +1,12 @@
 # 🚨 GeoAlarm
 
-A **location-based smart alarm app** built with Flutter that triggers an alarm when you reach your destination — even if your phone is locked or the app is in the background.
+A **location-based smart alarm app** built with Flutter that triggers an alarm when you reach your destination.
 
 ---
 
 ## 📌 Motivation
 
-Missing stops while traveling is a common problem — whether you're on a bus, train, or cab. Existing solutions either:
-
-- Don’t work in the background
-- Require internet-heavy navigation
-- Depend on paid APIs
-
-**GeoAlarm was built to solve this problem using a fully free, offline-capable, and lightweight approach.**
-
-The goal was to design a system that:
+Missing stops while traveling is a common problem for me. So my goal was to design a system that
 
 - Continuously tracks location
 - Works even when the app is minimized or phone is locked
@@ -25,14 +17,13 @@ The goal was to design a system that:
 
 ## 🚀 Features
 
-- 📍 Select destination by tapping map or searching a place
-- 🔎 Search places using OpenStreetMap (Nominatim API)
-- 🧭 Draw real-time route using OSRM routing API
-- 📏 Live distance tracking
-- 🔋 Background location tracking (works when app is closed)
-- 🚨 Alarm triggers automatically on reaching destination
-- 🔔 Notification + sound alert system
-- 🗺️ Fully free maps (OpenStreetMap — no Google Maps dependency)
+-  Select destination by tapping map or searching a place
+-  Search places using OpenStreetMap (Nominatim API)
+-  Draw real-time route using OSRM routing API
+-  Live distance tracking
+-  Background location tracking (works when app is closed)
+-  Alarm triggers automatically on reaching destination
+-  Fully free maps (OpenStreetMap — no Google Maps dependency)
 
 ---
 
@@ -141,28 +132,6 @@ IF distance <= radius AND alarm not triggered:
 
 ---
 
-## 📂 Project Structure
-
-```
-lib/
- ├── core/
- │   ├── services/
- │   │   ├── alarm_service.dart
- │   │   ├── location_service.dart
- │   │   ├── notification_service.dart
- │   │   ├── background_service.dart
- │   ├── utils/
- │   │   ├── distance_calculator.dart
- │
- ├── features/
- │   ├── geoalarm/
- │   │   ├── presentation/
- │   │   │   ├── screens/
- │   │   │   │   ├── home_screen.dart
-```
-
----
-
 ## ⚙️ Setup Instructions
 
 ```bash
@@ -182,40 +151,6 @@ flutter run
 
 ---
 
-## 🔮 Future Improvements
+## 👨‍💻 Author - Me
 
-- Offline maps support
-- Smart wake-lock handling
-- Battery optimization bypass
-- Voice alerts instead of simple alarm
-- Multiple destination alarms
-- ETA prediction
-
----
-
-## 🏁 Conclusion
-
-GeoAlarm demonstrates how a real-world problem can be solved using:
-
-- Free APIs
-- Efficient background processing
-- Lightweight Flutter architecture
-
-It showcases concepts like:
-
-- Location tracking
-- Background services
-- API integration
-- Event-based triggers
-
----
-
-## 👨‍💻 Author
-
-Built as a practical project to explore **real-time systems, mobile architecture, and background processing in Flutter.**
-
----
-
-## ⭐ If you like this project
-
-Give it a star on GitHub ⭐
+Built as a practical project to explore real-time systems, mobile architecture, and background processing in Flutter. 
