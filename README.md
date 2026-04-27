@@ -1,10 +1,10 @@
-# 🚨 GeoAlarm
+#  GeoAlarm
 
 A **location-based smart alarm app** built with Flutter that triggers an alarm when you reach your destination.
 
 ---
 
-## 📌 Motivation
+##  Motivation
 
 Missing stops while traveling is a common problem for me. So my goal was to design a system that
 
@@ -15,7 +15,7 @@ Missing stops while traveling is a common problem for me. So my goal was to desi
 
 ---
 
-## 🚀 Features
+##  Features
 
 -  Select destination by tapping map or searching a place
 -  Search places using OpenStreetMap (Nominatim API)
@@ -27,32 +27,32 @@ Missing stops while traveling is a common problem for me. So my goal was to desi
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
-### 🎯 Frontend
+###  Frontend
 
 - **Flutter** (Dart)
 - Material UI
 
-### 📍 Location & Background Services
+###  Location & Background Services
 
 - `geolocator` → real-time GPS tracking
 - `flutter_background_service` → background execution
 
-### 🗺️ Maps & Routing (Free APIs)
+###  Maps & Routing (Free APIs)
 
 - **OpenStreetMap** → map tiles
 - **Nominatim API** → place search
 - **OSRM API** → route generation
 
-### 🔊 Alarm & Notifications
+###  Alarm & Notifications
 
 - `audioplayers` → alarm sound playback
 - Local notification service → alert user
 
 ---
 
-## 🧠 Core Logic
+##  Core Logic
 
 ### 1. Destination Selection
 
@@ -132,7 +132,7 @@ IF distance <= radius AND alarm not triggered:
 
 ---
 
-## ⚙️ Setup Instructions
+##  Setup Instructions
 
 ```bash
 git clone https://github.com/yourusername/geoalarm.git
@@ -143,7 +143,7 @@ flutter run
 
 ---
 
-## ⚠️ Limitations
+##  Limitations
 
 - Background tracking may be restricted by some Android battery optimizations
 - Fully closed apps (force stop) may stop background service
@@ -151,6 +151,6 @@ flutter run
 
 ---
 
-## 👨‍💻 Author - Me
+##  Author - Me
 
 Built as a practical project to explore real-time systems, mobile architecture, and background processing in Flutter. 
